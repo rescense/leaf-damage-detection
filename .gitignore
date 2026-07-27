@@ -1,0 +1,12 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.autosave
+
+# Generated output from TaskI_main.m
+Output/
+
+# OS
+.DS_Store
+Thumbs.db
